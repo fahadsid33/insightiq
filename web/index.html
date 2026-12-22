@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>InsightIQ — Business Analytics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/plotly.js/2.35.2/plotly.min.js"></script>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Primary navigation">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="logo">Insight<i>IQ</i></span>
+      </div>
+      <div class="ds-pill" id="sidebar-ds">Ready for your file</div>
+      <label class="side-upload-btn" id="side-upload-wrap">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+        <span>Upload file</span>
+        <input id="side-file-input" type="file" accept=".csv,.xlsx,.xls" hidden />
+      </label>
+      <button type="button" class="side-clear-btn" id="clear-btn" style="display:none">Clear session</button>
+      <nav class="side-nav" id="side-nav"></nav>
+    </aside>
+
+    <div class="content-shell">
+      <header class="topbar">
+        <div class="topbar-mobile-brand">
+          <span class="logo">Insight<i>IQ</i></span>
+          <span class="ds-inline" id="top-ds"></span>
+        </div>
+
+        <div class="topbar-actions">
+          <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle day or night theme" title="Day / Night">
+            <span id="theme-icon">☀</span>
+            <span id="theme-label">Day</span>
+          </button>
+
+          <div class="dropdown" id="global-dl-wrap">
+            <button type="button" class="btn" id="global-dl-btn">Download report ▾</button>
+            <div class="dropdown-menu" id="global-dl-menu">
+              <button type="button" data-dl-full="pdf">Full Report (PDF)</button>
+              <button type="button" data-dl-full="html">Full Report (HTML)</button>
+              <button type="button" data-dl-full="md">Full Report (Markdown)</button>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main id="main" class="main-area"></main>
+    </div>
+  </div>
+
+  <nav class="bottom-nav" id="bottom-nav" aria-label="Mobile navigation"></nav>
+
+  <div id="toasts" class="toast-stack" aria-live="polite"></div>
+
+  <div id="tip" class="chat-tip">Ask your data</div>
+  <button type="button" id="orb" aria-label="Open data assistant" title="Ask your data">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M12 7v2M12 13h.01"/></svg>
+  </button>
+
+  <section id="chat" aria-label="Ask InsightIQ">
+    <div class="chat-head">
+      <div class="chat-title">
+        <span class="chat-dot"></span>
+        <span>Ask your data</span>
+      </div>
+      <button type="button" id="chat-close" aria-label="Close">×</button>
+    </div>
+    <div id="chat-log"></div>
+    <form id="chat-form">
+      <input id="chat-input" placeholder="Ask a question in English…" autocomplete="off" />
+      <button type="submit" class="btn pri">Send</button>
+    </form>
+  </section>
+
+  <script src="/config.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,736 @@
+{
+  "mode": "groq_live",
+  "dataset": "C:\\Users\\abiyan\\Desktop\\New folder\\insightiq\\data\\superstore.csv",
+  "total_questions": 30,
+  "correct_count": 30,
+  "accuracy": 1.0,
+  "accuracy_pct": 100.0,
+  "avg_latency_ms": 13682.52,
+  "first_try_rate": 1.0,
+  "self_correction_rate": 0.0,
+  "results": [
+    {
+      "id": 1,
+      "category": "scalar",
+      "question": "What are the total sales across the entire dataset?",
+      "expected": 2297200.8603,
+      "actual": 2297200.8603,
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 16442.34,
+      "error": null
+    },
+    {
+      "id": 2,
+      "category": "scalar",
+      "question": "What is the total profit across all orders?",
+      "expected": 286397.0217,
+      "actual": 286397.0217,
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 1573.66,
+      "error": null
+    },
+    {
+      "id": 3,
+      "category": "scalar",
+      "question": "How many total rows/line items are in the dataset?",
+      "expected": 9994,
+      "actual": 9994,
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 1550.32,
+      "error": null
+    },
+    {
+      "id": 4,
+      "category": "scalar",
+      "question": "How many unique orders are in the dataset?",
+      "expected": 5009,
+      "actual": 5009,
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 10329.77,
+      "error": null
+    },
+    {
+      "id": 5,
+      "category": "scalar",
+      "question": "How many unique customers are in the dataset?",
+      "expected": 793,
+      "actual": 793,
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 18165.3,
+      "error": null
+    },
+    {
+      "id": 6,
+      "category": "scalar",
+      "question": "What is the total quantity of units sold?",
+      "expected": 37873,
+      "actual": 37873.0,
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 18516.75,
+      "error": null
+    },
+    {
+      "id": 7,
+      "category": "scalar",
+      "question": "What is the average discount across all line items?",
+      "expected": 0.1562027216329798,
+      "actual": 0.1562027216329798,
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 18128.7,
+      "error": null
+    },
+    {
+      "id": 8,
+      "category": "scalar",
+      "question": "What is the overall profit margin percentage (total profit divided by total sales times 100)?",
+      "expected": 12.467217240315605,
+      "actual": 12.467217240315605,
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 18735.05,
+      "error": null
+    },
+    {
+      "id": 9,
+      "category": "filtered",
+      "question": "What are the total sales in the West region?",
+      "expected": 725457.8245,
+      "actual": 725457.8245,
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 18611.57,
+      "error": null
+    },
+    {
+      "id": 10,
+      "category": "filtered",
+      "question": "What is the total profit for the Technology category?",
+      "expected": 145454.9481,
+      "actual": 145454.9481,
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 18051.36,
+      "error": null
+    },
+    {
+      "id": 11,
+      "category": "filtered",
+      "question": "What are the total sales in the Consumer segment?",
+      "expected": 1161401.3449999997,
+      "actual": 1161401.3449999997,
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 18064.01,
+      "error": null
+    },
+    {
+      "id": 12,
+      "category": "filtered",
+      "question": "What are the total sales in California?",
+      "expected": 457687.6315,
+      "actual": 457687.6315,
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 17616.95,
+      "error": null
+    },
+    {
+      "id": 13,
+      "category": "filtered",
+      "question": "How many orders were shipped using Same Day ship mode?",
+      "expected": 264,
+      "actual": 264,
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 15940.04,
+      "error": null
+    },
+    {
+      "id": 14,
+      "category": "filtered",
+      "question": "What is the total profit in the Furniture category?",
+      "expected": 18451.272800000006,
+      "actual": 18451.272800000006,
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 16729.6,
+      "error": null
+    },
+    {
+      "id": 15,
+      "category": "filtered",
+      "question": "How many line items had a discount greater than 0.2?",
+      "expected": 1393,
+      "actual": "1393",
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 13113.9,
+      "error": null
+    },
+    {
+      "id": 16,
+      "category": "groupby",
+      "question": "Which region has the highest total sales?",
+      "expected": "West",
+      "actual": "West",
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 2903.19,
+      "error": null
+    },
+    {
+      "id": 17,
+      "category": "groupby",
+      "question": "Which category has the highest total profit?",
+      "expected": "Technology",
+      "actual": "Technology",
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 8895.5,
+      "error": null
+    },
+    {
+      "id": 18,
+      "category": "groupby",
+      "question": "Which sub-category has the lowest (worst) total profit?",
+      "expected": "Tables",
+      "actual": "Tables",
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 14671.02,
+      "error": null
+    },
+    {
+      "id": 19,
+      "category": "groupby",
+      "question": "Which state has the highest total sales?",
+      "expected": "California",
+      "actual": "California",
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 14814.13,
+      "error": null
+    },
+    {
+      "id": 20,
+      "category": "groupby",
+      "question": "Which city has the highest total sales?",
+      "expected": "New York City",
+      "actual": "New York City",
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 14490.13,
+      "error": null
+    },
+    {
+      "id": 21,
+      "category": "groupby",
+      "question": "Which customer segment generates the highest total sales?",
+      "expected": "Consumer",
+      "actual": "Consumer",
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 14749.43,
+      "error": null
+    },
+    {
+      "id": 22,
+      "category": "groupby",
+      "question": "Which ship mode is used for the most unique orders?",
+      "expected": "Standard Class",
+      "actual": "Standard Class",
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 14780.74,
+      "error": null
+    },
+    {
+      "id": 23,
+      "category": "groupby",
+      "question": "Which sub-category has the highest total sales?",
+      "expected": "Phones",
+      "actual": "Phones",
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 14391.65,
+      "error": null
+    },
+    {
+      "id": 24,
+      "category": "timeseries",
+      "question": "Which year had the highest total sales?",
+      "expected": 2018,
+      "actual": "2018",
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 14559.54,
+      "error": null
+    },
+    {
+      "id": 25,
+      "category": "timeseries",
+      "question": "Which year had the highest total profit?",
+      "expected": 2018,
+      "actual": "2018",
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 14271.44,
+      "error": null
+    },
+    {
+      "id": 26,
+      "category": "timeseries",
+      "question": "What are the total sales in the latest year in the dataset?",
+      "expected": 733215.2552,
+      "actual": 733215.2552,
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 14534.7,
+      "error": null
+    },
+    {
+      "id": 27,
+      "category": "roman_urdu",
+      "question": "Sab se zyada sales kis region mein hui?",
+      "expected": "West",
+      "actual": "West",
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 14093.09,
+      "error": null
+    },
+    {
+      "id": 28,
+      "category": "roman_urdu",
+      "question": "Office Supplies category ki total sales kitni hai?",
+      "expected": 719047.032,
+      "actual": 719047.032,
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 14330.8,
+      "error": null
+    },
+    {
+      "id": 29,
+      "category": "root_cause",
+      "question": "Why did sales change in the latest month compared to the previous month?",
+      "expected": -29.226797706078607,
+      "actual": {
+        "date_col": "Order Date",
+        "metric_col": "Sales",
+        "period_a": "2018-11",
+        "period_b": "2018-12",
+        "total_a": 118447.83,
+        "total_b": 83829.32,
+        "abs_change": -34618.51,
+        "pct_change": -29.23,
+        "direction": "decrease",
+        "dimensions": {
+          "Region": {
+            "top_drivers": [
+              {
+                "segment": "East",
+                "period_a": 45633.64,
+                "period_b": 20084.42,
+                "delta": -25549.22,
+                "pct_change": -55.99,
+                "contribution_pct": 73.8
+              },
+              {
+                "segment": "South",
+                "period_a": 28717.42,
+                "period_b": 15209.74,
+                "delta": -13507.68,
+                "pct_change": -47.04,
+                "contribution_pct": 39.02
+              }
+            ],
+            "top_offsets": [
+              {
+                "segment": "Central",
+                "period_a": 15154.98,
+                "period_b": 18883.07,
+                "delta": 3728.09,
+                "pct_change": 24.6,
+                "contribution_pct": -10.77
+              },
+              {
+                "segment": "West",
+                "period_a": 28941.79,
+                "period_b": 29652.1,
+                "delta": 710.31,
+                "pct_change": 2.45,
+                "contribution_pct": -2.05
+              }
+            ]
+          },
+          "Category": {
+            "top_drivers": [
+              {
+                "segment": "Technology",
+                "period_a": 49918.77,
+                "period_b": 21984.91,
+                "delta": -27933.86,
+                "pct_change": -55.96,
+                "contribution_pct": 80.69
+              },
+              {
+                "segment": "Furniture",
+                "period_a": 37056.72,
+                "period_b": 31407.47,
+                "delta": -5649.25,
+                "pct_change": -15.24,
+                "contribution_pct": 16.32
+              },
+              {
+                "segment": "Office Supplies",
+                "period_a": 31472.34,
+                "period_b": 30436.94,
+                "delta": -1035.4,
+                "pct_change": -3.29,
+                "contribution_pct": 2.99
+              }
+            ],
+            "top_offsets": []
+          },
+          "Sub-Category": {
+            "top_drivers": [
+              {
+                "segment": "Machines",
+                "period_a": 11761.38,
+                "period_b": 1248.97,
+                "delta": -10512.41,
+                "pct_change": -89.38,
+                "contribution_pct": 30.37
+              },
+              {
+                "segment": "Phones",
+                "period_a": 17407.14,
+                "period_b": 9067.06,
+                "delta": -8340.08,
+                "pct_change": -47.91,
+                "contribution_pct": 24.09
+              },
+              {
+                "segment": "Copiers",
+                "period_a": 12359.94,
+                "period_b": 6679.89,
+                "delta": -5680.05,
+                "pct_change": -45.96,
+                "contribution_pct": 16.41
+              },
+              {
+                "segment": "Tables",
+                "period_a": 13658.69,
+                "period_b": 8725.24,
+                "delta": -4933.44,
+                "pct_change": -36.12,
+                "contribution_pct": 14.25
+              },
+              {
+                "segment": "Accessories",
+                "period_a": 8390.32,
+                "period_b": 4989.0,
+                "delta": -3401.32,
+                "pct_change": -40.54,
+                "contribution_pct": 9.83
+              }
+            ],
+            "top_offsets": [
+              {
+                "segment": "Supplies",
+                "period_a": 452.0,
+                "period_b": 2566.34,
+                "delta": 2114.34,
+                "pct_change": 467.78,
+                "contribution_pct": -6.11
+              },
+              {
+                "segment": "Bookcases",
+                "period_a": 2122.69,
+                "period_b": 3654.1,
+                "delta": 1531.41,
+                "pct_change": 72.14,
+                "contribution_pct": -4.42
+              },
+              {
+                "segment": "Chairs",
+                "period_a": 14561.22,
+                "period_b": 14966.46,
+                "delta": 405.24,
+                "pct_change": 2.78,
+                "contribution_pct": -1.17
+              },
+              {
+                "segment": "Paper",
+                "period_a": 3620.61,
+                "period_b": 3890.71,
+                "delta": 270.1,
+                "pct_change": 7.46,
+                "contribution_pct": -0.78
+              },
+              {
+                "segment": "Labels",
+                "period_a": 207.93,
+                "period_b": 278.72,
+                "delta": 70.79,
+                "pct_change": 34.04,
+                "contribution_pct": -0.2
+              }
+            ]
+          },
+          "Segment": {
+            "top_drivers": [
+              {
+                "segment": "Corporate",
+                "period_a": 44644.08,
+                "period_b": 20524.43,
+                "delta": -24119.64,
+                "pct_change": -54.03,
+                "contribution_pct": 69.67
+              },
+              {
+                "segment": "Home Office",
+                "period_a": 24013.68,
+                "period_b": 13072.43,
+                "delta": -10941.25,
+                "pct_change": -45.56,
+                "contribution_pct": 31.61
+              }
+            ],
+            "top_offsets": [
+              {
+                "segment": "Consumer",
+                "period_a": 49790.06,
+                "period_b": 50232.46,
+                "delta": 442.39,
+                "pct_change": 0.89,
+                "contribution_pct": -1.28
+              }
+            ]
+          }
+        },
+        "summary_text": "Metric: Sales | Comparison: 2018-11 -> 2018-12\nOverall: 118,447.83 -> 83,829.32 (Change: -34,618.51, -29.23%)\n\nDimension: Region\n  - Driver: East | 45,633.64 -> 20,084.42 (Delta: -25,549.22, -55.99%, Share of change: 73.8%)\n  - Driver: South | 28,717.42 -> 15,209.74 (Delta: -13,507.68, -47.04%, Share of change: 39.0%)\n  - Offset: Central | 15,154.98 -> 18,883.07 (Delta: +3,728.09, +24.60%)\n  - Offset: West | 28,941.79 -> 29,652.10 (Delta: +710.31, +2.45%)\n\nDimension: Category\n  - Driver: Technology | 49,918.77 -> 21,984.91 (Delta: -27,933.86, -55.96%, Share of change: 80.7%)\n  - Driver: Furniture | 37,056.72 -> 31,407.47 (Delta: -5,649.25, -15.24%, Share of change: 16.3%)\n  - Driver: Office Supplies | 31,472.34 -> 30,436.94 (Delta: -1,035.40, -3.29%, Share of change: 3.0%)\n\nDimension: Sub-Category\n  - Driver: Machines | 11,761.38 -> 1,248.97 (Delta: -10,512.41, -89.38%, Share of change: 30.4%)\n  - Driver: Phones | 17,407.14 -> 9,067.06 (Delta: -8,340.08, -47.91%, Share of change: 24.1%)\n  - Driver: Copiers | 12,359.94 -> 6,679.89 (Delta: -5,680.05, -45.96%, Share of change: 16.4%)\n  - Offset: Supplies | 452.00 -> 2,566.34 (Delta: +2,114.34, +467.78%)\n  - Offset: Bookcases | 2,122.69 -> 3,654.10 (Delta: +1,531.41, +72.14%)\n\nDimension: Segment\n  - Driver: Corporate | 44,644.08 -> 20,524.43 (Delta: -24,119.64, -54.03%, Share of change: 69.7%)\n  - Driver: Home Office | 24,013.68 -> 13,072.43 (Delta: -10,941.25, -45.56%, Share of change: 31.6%)\n  - Offset: Consumer | 49,790.06 -> 50,232.46 (Delta: +442.39, +0.89%)"
+      },
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 8482.52,
+      "error": null
+    },
+    {
+      "id": 30,
+      "category": "root_cause",
+      "question": "Why did profit change in the latest month compared to the previous month?",
+      "expected": -12.453498304667287,
+      "actual": {
+        "date_col": "Order Date",
+        "metric_col": "Profit",
+        "period_a": "2018-11",
+        "period_b": "2018-12",
+        "total_a": 9690.1,
+        "total_b": 8483.35,
+        "abs_change": -1206.76,
+        "pct_change": -12.45,
+        "direction": "decrease",
+        "dimensions": {
+          "Region": {
+            "top_drivers": [
+              {
+                "segment": "East",
+                "period_a": 9390.26,
+                "period_b": 3225.1,
+                "delta": -6165.16,
+                "pct_change": -65.65,
+                "contribution_pct": 510.89
+              }
+            ],
+            "top_offsets": [
+              {
+                "segment": "South",
+                "period_a": -1624.81,
+                "period_b": 2327.3,
+                "delta": 3952.11,
+                "pct_change": -243.24,
+                "contribution_pct": -327.5
+              },
+              {
+                "segment": "West",
+                "period_a": 3443.25,
+                "period_b": 4169.32,
+                "delta": 726.08,
+                "pct_change": 21.09,
+                "contribution_pct": -60.17
+              },
+              {
+                "segment": "Central",
+                "period_a": -1518.6,
+                "period_b": -1238.38,
+                "delta": 280.22,
+                "pct_change": -18.45,
+                "contribution_pct": -23.22
+              }
+            ]
+          },
+          "Category": {
+            "top_drivers": [
+              {
+                "segment": "Office Supplies",
+                "period_a": 3609.1,
+                "period_b": 1774.31,
+                "delta": -1834.79,
+                "pct_change": -50.84,
+                "contribution_pct": 152.04
+              },
+              {
+                "segment": "Technology",
+                "period_a": 5674.94,
+                "period_b": 5562.28,
+                "delta": -112.66,
+                "pct_change": -1.99,
+                "contribution_pct": 9.34
+              }
+            ],
+            "top_offsets": [
+              {
+                "segment": "Furniture",
+                "period_a": 406.06,
+                "period_b": 1146.75,
+                "delta": 740.69,
+                "pct_change": 182.41,
+                "contribution_pct": -61.38
+              }
+            ]
+          },
+          "Sub-Category": {
+            "top_drivers": [
+              {
+                "segment": "Copiers",
+                "period_a": 5426.98,
+                "period_b": 2540.96,
+                "delta": -2886.02,
+                "pct_change": -53.18,
+                "contribution_pct": 239.16
+              },
+              {
+                "segment": "Binders",
+                "period_a": -973.18,
+                "period_b": -2689.62,
+                "delta": -1716.44,
+                "pct_change": 176.37,
+                "contribution_pct": 142.24
+              },
+              {
+                "segment": "Phones",
+                "period_a": 2562.66,
+                "period_b": 1680.84,
+                "delta": -881.82,
+                "pct_change": -34.41,
+                "contribution_pct": 73.07
+              },
+              {
+                "segment": "Accessories",
+                "period_a": 2181.12,
+                "period_b": 1380.27,
+                "delta": -800.85,
+                "pct_change": -36.72,
+                "contribution_pct": 66.36
+              },
+              {
+                "segment": "Furnishings",
+                "period_a": 822.55,
+                "period_b": 270.08,
+                "delta": -552.47,
+                "pct_change": -67.17,
+                "contribution_pct": 45.78
+              }
+            ],
+            "top_offsets": [
+              {
+                "segment": "Machines",
+                "period_a": -4495.83,
+                "period_b": -39.79,
+                "delta": 4456.03,
+                "pct_change": -99.11,
+                "contribution_pct": -369.26
+              },
+              {
+                "segment": "Chairs",
+                "period_a": 954.03,
+                "period_b": 2020.43,
+                "delta": 1066.4,
+                "pct_change": 111.78,
+                "contribution_pct": -88.37
+              },
+              {
+                "segment": "Tables",
+                "period_a": -1176.37,
+                "period_b": -776.97,
+                "delta": 399.41,
+                "pct_change": -33.95,
+                "contribution_pct": -33.1
+              },
+              {
+                "segment": "Supplies",
+                "period_a": -66.98,
+                "period_b": 109.66,
+                "delta": 176.65,
+                "pct_change": -263.71,
+                "contribution_pct": -14.64
+              },
+              {
+                "segment": "Paper",
+                "period_a": 1547.28,
+                "period_b": 1703.73,
+                "delta": 156.45,
+                "pct_change": 10.11,
+                "contribution_pct": -12.96
+              }
+            ]
+          },
+          "Segment": {
+            "top_drivers": [
+              {
+                "segment": "Corporate",
+                "period_a": 697.01,
+                "period_b": -760.59,
+                "delta": -1457.61,
+                "pct_change": -209.12,
+                "contribution_pct": 120.79
+              },
+              {
+                "segment": "Consumer",
+                "period_a": 6131.88,
+                "period_b": 5836.24,
+                "delta": -295.64,
+                "pct_change": -4.82,
+                "contribution_pct": 24.5
+              }
+            ],
+            "top_offsets": [
+              {
+                "segment": "Home Office",
+                "period_a": 2861.21,
+                "period_b": 3407.7,
+                "delta": 546.49,
+                "pct_change": 19.1,
+                "contribution_pct": -45.29
+              }
+            ]
+          }
+        },
+        "summary_text": "Metric: Profit | Comparison: 2018-11 -> 2018-12\nOverall: 9,690.10 -> 8,483.35 (Change: -1,206.76, -12.45%)\n\nDimension: Region\n  - Driver: East | 9,390.26 -> 3,225.10 (Delta: -6,165.16, -65.65%, Share of change: 510.9%)\n  - Offset: South | -1,624.81 -> 2,327.30 (Delta: +3,952.11, -243.24%)\n  - Offset: West | 3,443.25 -> 4,169.32 (Delta: +726.08, +21.09%)\n\nDimension: Category\n  - Driver: Office Supplies | 3,609.10 -> 1,774.31 (Delta: -1,834.79, -50.84%, Share of change: 152.0%)\n  - Driver: Technology | 5,674.94 -> 5,562.28 (Delta: -112.66, -1.99%, Share of change: 9.3%)\n  - Offset: Furniture | 406.06 -> 1,146.75 (Delta: +740.69, +182.41%)\n\nDimension: Sub-Category\n  - Driver: Copiers | 5,426.98 -> 2,540.96 (Delta: -2,886.02, -53.18%, Share of change: 239.2%)\n  - Driver: Binders | -973.18 -> -2,689.62 (Delta: -1,716.44, +176.37%, Share of change: 142.2%)\n  - Driver: Phones | 2,562.66 -> 1,680.84 (Delta: -881.82, -34.41%, Share of change: 73.1%)\n  - Offset: Machines | -4,495.83 -> -39.79 (Delta: +4,456.03, -99.11%)\n  - Offset: Chairs | 954.03 -> 2,020.43 (Delta: +1,066.40, +111.78%)\n\nDimension: Segment\n  - Driver: Corporate | 697.01 -> -760.59 (Delta: -1,457.61, -209.12%, Share of change: 120.8%)\n  - Driver: Consumer | 6,131.88 -> 5,836.24 (Delta: -295.64, -4.82%, Share of change: 24.5%)\n  - Offset: Home Office | 2,861.21 -> 3,407.70 (Delta: +546.49, +19.10%)"
+      },
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 8938.26,
+      "error": null
+    }
+  ]
+}

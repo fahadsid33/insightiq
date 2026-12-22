@@ -1,0 +1,313 @@
+{
+  "mode": "dry_run",
+  "dataset": "C:\\Users\\abiyan\\Desktop\\New folder\\insightiq\\data\\superstore.csv",
+  "total_questions": 30,
+  "correct_count": 30,
+  "accuracy": 1.0,
+  "accuracy_pct": 100.0,
+  "avg_latency_ms": 61.25,
+  "first_try_rate": 1.0,
+  "self_correction_rate": 0.0,
+  "results": [
+    {
+      "id": 1,
+      "category": "scalar",
+      "question": "What are the total sales across the entire dataset?",
+      "expected": 2297200.8603,
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 0.0,
+      "error": null
+    },
+    {
+      "id": 2,
+      "category": "scalar",
+      "question": "What is the total profit across all orders?",
+      "expected": 286397.0217,
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 0.0,
+      "error": null
+    },
+    {
+      "id": 3,
+      "category": "scalar",
+      "question": "How many total rows/line items are in the dataset?",
+      "expected": 9994,
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 0.0,
+      "error": null
+    },
+    {
+      "id": 4,
+      "category": "scalar",
+      "question": "How many unique orders are in the dataset?",
+      "expected": 5009,
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 0.0,
+      "error": null
+    },
+    {
+      "id": 5,
+      "category": "scalar",
+      "question": "How many unique customers are in the dataset?",
+      "expected": 793,
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 0.0,
+      "error": null
+    },
+    {
+      "id": 6,
+      "category": "scalar",
+      "question": "What is the total quantity of units sold?",
+      "expected": 37873,
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 0.0,
+      "error": null
+    },
+    {
+      "id": 7,
+      "category": "scalar",
+      "question": "What is the average discount across all line items?",
+      "expected": 0.1562027216329798,
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 0.0,
+      "error": null
+    },
+    {
+      "id": 8,
+      "category": "scalar",
+      "question": "What is the overall profit margin percentage (total profit divided by total sales times 100)?",
+      "expected": 12.467217240315605,
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 0.0,
+      "error": null
+    },
+    {
+      "id": 9,
+      "category": "filtered",
+      "question": "What are the total sales in the West region?",
+      "expected": 725457.8245,
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 0.0,
+      "error": null
+    },
+    {
+      "id": 10,
+      "category": "filtered",
+      "question": "What is the total profit for the Technology category?",
+      "expected": 145454.9481,
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 0.0,
+      "error": null
+    },
+    {
+      "id": 11,
+      "category": "filtered",
+      "question": "What are the total sales in the Consumer segment?",
+      "expected": 1161401.3449999997,
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 0.0,
+      "error": null
+    },
+    {
+      "id": 12,
+      "category": "filtered",
+      "question": "What are the total sales in California?",
+      "expected": 457687.6315,
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 0.0,
+      "error": null
+    },
+    {
+      "id": 13,
+      "category": "filtered",
+      "question": "How many orders were shipped using Same Day ship mode?",
+      "expected": 264,
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 0.0,
+      "error": null
+    },
+    {
+      "id": 14,
+      "category": "filtered",
+      "question": "What is the total profit in the Furniture category?",
+      "expected": 18451.272800000006,
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 0.0,
+      "error": null
+    },
+    {
+      "id": 15,
+      "category": "filtered",
+      "question": "How many line items had a discount greater than 0.2?",
+      "expected": 1393,
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 0.0,
+      "error": null
+    },
+    {
+      "id": 16,
+      "category": "groupby",
+      "question": "Which region has the highest total sales?",
+      "expected": "West",
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 0.0,
+      "error": null
+    },
+    {
+      "id": 17,
+      "category": "groupby",
+      "question": "Which category has the highest total profit?",
+      "expected": "Technology",
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 0.0,
+      "error": null
+    },
+    {
+      "id": 18,
+      "category": "groupby",
+      "question": "Which sub-category has the lowest (worst) total profit?",
+      "expected": "Tables",
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 0.0,
+      "error": null
+    },
+    {
+      "id": 19,
+      "category": "groupby",
+      "question": "Which state has the highest total sales?",
+      "expected": "California",
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 0.0,
+      "error": null
+    },
+    {
+      "id": 20,
+      "category": "groupby",
+      "question": "Which city has the highest total sales?",
+      "expected": "New York City",
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 0.0,
+      "error": null
+    },
+    {
+      "id": 21,
+      "category": "groupby",
+      "question": "Which customer segment generates the highest total sales?",
+      "expected": "Consumer",
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 0.0,
+      "error": null
+    },
+    {
+      "id": 22,
+      "category": "groupby",
+      "question": "Which ship mode is used for the most unique orders?",
+      "expected": "Standard Class",
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 0.0,
+      "error": null
+    },
+    {
+      "id": 23,
+      "category": "groupby",
+      "question": "Which sub-category has the highest total sales?",
+      "expected": "Phones",
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 0.0,
+      "error": null
+    },
+    {
+      "id": 24,
+      "category": "timeseries",
+      "question": "Which year had the highest total sales?",
+      "expected": 2018,
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 0.0,
+      "error": null
+    },
+    {
+      "id": 25,
+      "category": "timeseries",
+      "question": "Which year had the highest total profit?",
+      "expected": 2018,
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 0.0,
+      "error": null
+    },
+    {
+      "id": 26,
+      "category": "timeseries",
+      "question": "What are the total sales in the latest year in the dataset?",
+      "expected": 733215.2552,
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 0.0,
+      "error": null
+    },
+    {
+      "id": 27,
+      "category": "roman_urdu",
+      "question": "Sab se zyada sales kis region mein hui?",
+      "expected": "West",
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 0.0,
+      "error": null
+    },
+    {
+      "id": 28,
+      "category": "roman_urdu",
+      "question": "Office Supplies category ki total sales kitni hai?",
+      "expected": 719047.032,
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 0.0,
+      "error": null
+    },
+    {
+      "id": 29,
+      "category": "root_cause",
+      "question": "Why did sales change in the latest month compared to the previous month?",
+      "expected": -29.226797706078607,
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 1521.59,
+      "error": null
+    },
+    {
+      "id": 30,
+      "category": "root_cause",
+      "question": "Why did profit change in the latest month compared to the previous month?",
+      "expected": -12.453498304667287,
+      "passed": true,
+      "attempts": 1,
+      "latency_ms": 316.05,
+      "error": null
+    }
+  ]
+}

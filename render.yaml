@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: insightiq-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false
+      - key: INSIGHTIQ_CORS_ORIGINS
+        value: "*"

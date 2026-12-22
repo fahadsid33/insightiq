@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+logs/*.jsonl
+data/telegram_uploads/
+data/api_registry.json
+mlruns/
+mlartifacts/
+*.db
+.pytest_cache/
+.ruff_cache/
+dist/
+build/

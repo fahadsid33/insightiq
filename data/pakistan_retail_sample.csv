@@ -1,0 +1,21 @@
+Order Date,City,Region,Category,Product Name,Sales,Profit,Quantity,Discount
+2026-01-05,Karachi,South,Electronics,Laptop Pro 14,185000,32000,2,0.05
+2026-01-12,Lahore,Central,Electronics,Wireless Earbuds,24000,6500,4,0.0
+2026-01-18,Islamabad,North,Furniture,Ergonomic Chair,72000,14500,3,0.1
+2026-01-25,Karachi,South,Office Supplies,Laser Printer Toner,31000,7200,5,0.0
+2026-02-04,Karachi,South,Electronics,Laptop Pro 14,260000,48000,3,0.05
+2026-02-09,Lahore,Central,Electronics,Smartphone X,195000,35000,3,0.05
+2026-02-14,Islamabad,North,Furniture,Standing Desk,110000,22000,2,0.05
+2026-02-20,Lahore,Central,Office Supplies,A4 Paper Bulk Pack,28000,5800,10,0.0
+2026-02-24,Karachi,South,Furniture,Conference Table,140000,25000,2,0.1
+2026-02-27,Islamabad,North,Electronics,4K Monitor 27-inch,125000,21000,3,0.05
+2026-03-03,Karachi,South,Electronics,Laptop Pro 14,92000,11000,1,0.15
+2026-03-08,Lahore,Central,Electronics,Smartphone X,64000,7500,1,0.15
+2026-03-11,Islamabad,North,Furniture,Standing Desk,55000,9000,1,0.1
+2026-03-16,Lahore,Central,Office Supplies,A4 Paper Bulk Pack,32000,6400,12,0.0
+2026-03-21,Karachi,South,Furniture,Conference Table,68000,6500,1,0.2
+2026-03-26,Islamabad,North,Electronics,4K Monitor 27-inch,82000,12000,2,0.1
+2026-04-02,Karachi,South,Electronics,Laptop Pro 14,210000,39000,2,0.0
+2026-04-10,Lahore,Central,Electronics,Smartphone X,220000,41000,3,0.0
+2026-04-15,Islamabad,North,Office Supplies,Desk Organizer Set,29500,8200,8,0.0
+2026-04-22,Lahore,Central,Furniture,Ergonomic Chair,98000,19500,4,0.05
