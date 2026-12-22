@@ -1,3 +1,9 @@
+---
+title: InsightIQ
+sdk: docker
+app_port: 8000
+---
+
 # InsightIQ: AI-Powered Business Data Analyst Agent
 
 InsightIQ is an AI-powered business data analyst agent that lets non-technical users ask natural-language questions (in **English** or **Roman Urdu**) about any CSV dataset. It profiles the dataset, generates safe pandas & Plotly code using **Groq** (`llama-3.3-70b-versatile`), executes it in an AST-restricted sandbox with **3-attempt self-correction**, performs **deterministic pandas root-cause analysis**, and tracks evaluation accuracy in **MLflow**.
